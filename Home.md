@@ -24,7 +24,7 @@ Follow these steps to install WelcomeAds on your Minecraft server:
 - Optional: One of the following plugins for easier configuration:
   - [ItemsAdder](https://spigotmc.org/itemsadder)
   - [Oraxen](https://spigotmc.org/oraxen)
-  - [NextO](https://spigotmc.org/nexto)
+  - [NexO](https://mcmodels.net/products/13172/nexo)
 
 If you're not using the above plugins, you'll need to create custom font textures for GUI backgrounds and images. Refer to the [Customizing Pages](#customizing-pages) guide for more details.
 
@@ -133,14 +133,14 @@ For more examples, see the [Examples](#examples) page.
 
 3. Save the file and reload the plugin using `/welcomeads reload`.
 
-### Integration with ItemsAdder, Oraxen, or NextO
-If you’re using **ItemsAdder**, example configuration files are provided with the plugin. To convert these for **Oraxen** or **NextO**, follow these steps:
+### Integration with ItemsAdder, Oraxen, or NexO
+If you’re using **ItemsAdder**, example configuration files are provided with the plugin. To convert these for **Oraxen** or **NexO**, follow these steps:
 1. Open the ItemsAdder example configuration.
 2. Adapt the format to your preferred plugin.
 3. Ensure the font textures match the placeholders used in `config.yml`.
 
 ### Without Third-Party Plugins
-If you don’t use ItemsAdder, Oraxen, or NextO, you’ll need to manually create font textures for custom backgrounds and GUI images. Refer to [Minecraft Resource Pack Documentation](https://minecraft.fandom.com/wiki/Resource_pack) for guidance.
+If you don’t use ItemsAdder, Oraxen, or NexO, you’ll need to manually create font textures for custom backgrounds and GUI images. Refer to [Minecraft Resource Pack Documentation](https://minecraft.fandom.com/wiki/Resource_pack) for guidance.
 
 ---
 
