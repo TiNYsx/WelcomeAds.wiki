@@ -63,10 +63,10 @@ inventory:
     delay: 100                                            # Delay before page change
     items:
       '1':                                                # Item name (can use any)
-        material: "PLAYER_HEAD"                           # Slot index (54 slot inventory)
-        slot: 49                                          # In-Game Item name
-        name: "&aPlayer Profile"                          # Lore (can add more than 1 line)
-        lore:
+        material: "PLAYER_HEAD"                           # Item material
+        slot: 49                                          # Slot index (54 slot inventory)
+        name: "&aPlayer Profile"                          # In-Game Item name
+        lore:                                             # Lore (can add more than 1 line)
         - "&r"
         - "&7Name: &a%player_name%"
         - "&fThanks for being part of our Community!"
