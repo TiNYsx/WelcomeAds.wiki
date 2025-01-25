@@ -21,6 +21,7 @@ Follow these steps to install WelcomeAds on your Minecraft server:
 
 ### Requirements:
 - Minecraft server version: **1.20.x**
+- [PlayerHeads](https://github.com/crashdemons/PlayerHeads/releases) plugin
 - Optional: One of the following plugins for easier configuration:
   - [ItemsAdder](https://spigotmc.org/itemsadder)
   - [Oraxen](https://spigotmc.org/oraxen)
