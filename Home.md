@@ -63,7 +63,6 @@ inventory:
     enable: true                                          # Turn on/ off for this inventory
     permission: "welcomeads.open.welcome1"              # Permission to access this page
     title: "%img_vanilla_walcome_screen%"               # Set the title of the inventory, you can use both text and placeholder
-    open-sound: "minecraft:ui.loom.select_pattern"       # Inventory open sound
     nextpage: 'welcome2'                                  # Next page inventory name
     delay: 100                                            # Delay before page change
     background:                                           # Background override for this page
@@ -92,7 +91,6 @@ inventory:
 - `enable`: Whether this page is active.
 - `permission`: Permission to access this inventory page.
 - `title`: Title of the inventory GUI.
-- `open-sound`: Sound played when the inventory opens.
 - `nextpage`: The next page to open automatically after a delay.
 - `delay`: Time in ticks before moving to the next page.
 - `background`: Custom background settings per page.
@@ -105,7 +103,7 @@ commands:
   - "[console]command"     # Run command as console
   - "[player]command"      # Run command as the player
   - "[close]"              # Close the GUI
-  - "[sound]sound.name"    # Play a sound to the player
+  - "[sound]minecraft:sound.name"    # Play a sound to the player (only use lower case sound name with 'minecraft:' prefix)
 ```
 
 ---
@@ -120,7 +118,6 @@ commands:
      enable: true
      permission: "welcomeads.open.welcome4"
      title: "%img_custom_page%"
-     open-sound: "minecraft:block.note_block.pling"
      nextpage: 'welcome1'
      delay: 100
      items:
