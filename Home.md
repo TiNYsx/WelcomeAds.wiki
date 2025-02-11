@@ -21,7 +21,6 @@ Follow these steps to install WelcomeAds on your Minecraft server:
 
 ### Requirements:
 - Minecraft server version: **1.20.x**
-- [PlayerHeads](https://github.com/crashdemons/PlayerHeads/releases) plugin
 - Optional: One of the following plugins for easier configuration:
   - [ItemsAdder](https://spigotmc.org/itemsadder)
   - [Oraxen](https://spigotmc.org/oraxen)
@@ -38,13 +37,17 @@ The `config.yml` file contains all the settings for customizing your WelcomeAds 
 ### **General Settings**
 ```yaml
 joinpage: "welcome1" # The first page to show when a player joins.
+loadtype: "both"      # Choose to load on join, after resource pack load, or both.
+permission: "welcomeads.reload"  # Permission to reload the plugin.
 background: 
   enable: true
-  text: "&0%img_welcomeads_shift_l_1536%&0%img_welcomeads_background%&0%img_welcomeads_shift_l_1014%"
+  text: "&0%img_vanilla_walcome_shift_l_1536%&0%img_vanilla_walcome_background%&0%img_vanilla_walcome_shift_l_1014%"
   stay: 0
   fadeout: 10
 ```
 - `joinpage`: The default page to open when a player joins.
+- `loadtype`: The event trigger to show the join page (`onstart`, `onresourcepack`, or `both`).
+- `permission`: The permission required for `/welcomeads reload`.
 - `background`: Controls the title background:
   - `enable`: Whether to display a background image.
   - `text`: Custom emojis or font textures for the background.
@@ -58,10 +61,20 @@ Example:
 inventory:
   'welcome1':                                             # Inventory/ GUI name
     enable: true                                          # Turn on/ off for this inventory
-    title: "%img_welcomeads_page_1%"                      # Set the title of the inventory, you can use both text and placeholder
-    open-sound: "minecraft:ui.loom.select_pattern"        # Inventory open sound
+    permission: "welcomeads.open.welcome1"              # Permission to access this page
+    title: "%img_vanilla_walcome_screen%"               # Set the title of the inventory, you can use both text and placeholder
+    open-sound: "minecraft:ui.loom.select_pattern"       # Inventory open sound
     nextpage: 'welcome2'                                  # Next page inventory name
     delay: 100                                            # Delay before page change
+    background:                                           # Background override for this page
+      enable: true
+      text: "&0%img_vanilla_walcome_shift_l_1536%&x&c&d&e&6&c&3%img_vanilla_walcome_background%&0%img_vanilla_walcome_shift_l_1014%"
+      stay: 0
+      fadeout: 10
+    events:                                               # Event section
+      'onInventoryClose':
+        commands:
+        - "[console]help <player>"
     items:
       '1':                                                # Item name (can use any)
         material: "PLAYER_HEAD"                           # Item material
@@ -71,43 +84,33 @@ inventory:
         - "&r"
         - "&7Name: &a%player_name%"
         - "&fThanks for being part of our Community!"
-        commands:                                         # Command that will run when player click on the item
+        commands:                                         # Command that will run when player clicks the item
         - "[console]welcomeads open welcome2 <player>"
 ```
+
+### Explanation of Key Sections:
 - `enable`: Whether this page is active.
+- `permission`: Permission to access this inventory page.
 - `title`: Title of the inventory GUI.
 - `open-sound`: Sound played when the inventory opens.
 - `nextpage`: The next page to open automatically after a delay.
+- `delay`: Time in ticks before moving to the next page.
+- `background`: Custom background settings per page.
 - `items`: Define the items displayed in this inventory.
+- `events`: Custom actions triggered by events (e.g., `onInventoryClose`).
 
-- `PLAYER_HEAD` item type : You can use `:` (colon) to define the player name that you want to display, and that player must online.
-   ```yaml
-    items:
-      '1':
-        material: "PLAYER_HEAD:LaDieS_Elisa"   
-   ```
-
-For more examples, see the [Examples](#examples) page.
+### **Item Commands**
+```yaml
+commands:
+  - "[console]command"     # Run command as console
+  - "[player]command"      # Run command as the player
+  - "[close]"              # Close the GUI
+  - "[sound]sound.name"    # Play a sound to the player
+```
 
 ---
 
 ## Customizing Pages
-
-### Pre-Build command
-1. You can use `[command]<command>` to use the command as OP and use `[player]<command>` to run command as player when the player click the item.
-   
-   ```yaml
-         commands:
-         - "[console]welcomeads open welcome2 <player>"
-         - "[player]spawn"
-   ```
-2. You can use `[close]` to close the gui when player click the item.
-3. You can use `[sound]<sound>` to directly play sound to player.
-
-   ```yaml
-         commands:
-         - "[sound]minecraft:ui.loom.select_pattern"
-   ```
 
 ### Adding New Pages
 1. Open the `config.yml` file in the `plugins/WelcomeAds` folder.
@@ -115,6 +118,7 @@ For more examples, see the [Examples](#examples) page.
    ```yaml
    'welcome4':
      enable: true
+     permission: "welcomeads.open.welcome4"
      title: "%img_custom_page%"
      open-sound: "minecraft:block.note_block.pling"
      nextpage: 'welcome1'
