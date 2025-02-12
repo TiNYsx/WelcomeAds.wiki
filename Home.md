@@ -90,6 +90,7 @@ inventory:
 
 ### Explanation of Key Sections:
 - `enable`: Whether this page is active.
+- `force`: To force the player to can't close the current page.
 - `permission`: Permission to access this inventory page.
 - `title`: Title of the inventory GUI.
 - `nextpage`: The next page to open automatically after a delay.
