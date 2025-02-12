@@ -61,6 +61,7 @@ Example:
 inventory:
   'welcome1':                                             # Inventory/ GUI name
     enable: true                                          # Turn on/ off for this inventory
+    force: true                                           # Force player to stay, cancelling inventory close event
     permission: "welcomeads.open.welcome1"              # Permission to access this page
     title: "%img_vanilla_walcome_screen%"               # Set the title of the inventory, you can use both text and placeholder
     nextpage: 'welcome2'                                  # Next page inventory name
