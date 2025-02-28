@@ -8,6 +8,13 @@ Welcome to the **WelcomeAds** plugin wiki! Here you'll find detailed guides, con
 - [Customizing Pages](#customizing-pages)
 - [Examples](#examples)
 
+### Usefull links
+- [Material List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+- [Sound List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
+- [Enchantment List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
+- [Flag List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html)
+- [RGB Color picker](https://www.w3schools.com/colors/colors_rgb.asp)
+
 ---
 
 ## Installation Guide
@@ -62,8 +69,8 @@ inventory:
   'welcome1':                                             # Inventory/ GUI name
     enable: true                                          # Turn on/ off for this inventory
     force: true                                           # Force player to stay, cancelling inventory close event
-    permission: "welcomeads.open.welcome1"              # Permission to access this page
-    title: "%img_vanilla_walcome_screen%"               # Set the title of the inventory, you can use both text and placeholder
+    permission: "welcomeads.open.welcome1"                # Permission to access this page
+    title: "%img_vanilla_walcome_screen%"                 # Set the title of the inventory, you can use both text and placeholder
     nextpage: 'welcome2'                                  # Next page inventory name
     delay: 100                                            # Delay before page change
     background:                                           # Background override for this page
@@ -86,6 +93,12 @@ inventory:
         - "&fThanks for being part of our Community!"
         commands:                                         # Command that will run when player clicks the item
         - "[console]welcomeads open welcome2 <player>"
+        enchantments:                                     # Item enchantment
+        - "SHARPNESS:5"
+        flags:                                            # Hide flags
+        - "HIDE_ENCHANTMENTS"
+        dyes:                                             # Dye color for Leather items and Potion
+        - "00:255:128"
 ```
 
 ### Explanation of Key Sections:
