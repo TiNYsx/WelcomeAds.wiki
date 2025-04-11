@@ -43,8 +43,9 @@ The `config.yml` file contains all the settings for customizing your WelcomeAds 
 
 ### **General Settings**
 ```yaml
-joinpage: "welcome1" # The first page to show when a player joins.
+joinpage: "welcome1"  # The first page to show when a player joins.
 loadtype: "both"      # Choose to load on join, after resource pack load, or both.
+persession: true      # Set this to show welcomeads once per server session, reset after the server restart.
 permission: "welcomeads.reload"  # Permission to reload the plugin.
 background: 
   enable: true
@@ -54,6 +55,7 @@ background:
 ```
 - `joinpage`: The default page to open when a player joins.
 - `loadtype`: The event trigger to show the join page (`onstart`, `onresourcepack`, or `both`).
+- `persession`: The setting to show the welcomeads screen once per server session or not. (`true`, `false`)
 - `permission`: The permission required for `/welcomeads reload`.
 - `background`: Controls the title background:
   - `enable`: Whether to display a background image.
