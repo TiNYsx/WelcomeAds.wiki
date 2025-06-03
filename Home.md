@@ -14,6 +14,7 @@ Welcome to the **WelcomeAds** plugin wiki! Here you'll find detailed guides, con
 - [Enchantment List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
 - [Flag List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html)
 - [RGB Color picker](https://www.w3schools.com/colors/colors_rgb.asp)
+- [Minecraft Text/Color generator](https://www.birdflop.com/resources/rgb/)
 
 ---
 
