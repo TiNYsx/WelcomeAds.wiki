@@ -90,6 +90,7 @@ inventory:
         material: "PLAYER_HEAD"                           # Item material
         slot: 49                                          # Slot index (54 slot inventory)
         name: "&aPlayer Profile"                          # In-Game Item name
+        modeldata: 10000                                  # Item custom model data
         lore:                                             # Lore (can add more than 1 line)
         - "&r"
         - "&7Name: &a%player_name%"
