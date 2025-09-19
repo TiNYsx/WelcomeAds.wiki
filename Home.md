@@ -124,6 +124,13 @@ inventory:
       fadein: 0
       stay: 0
       fadeout: 10
+    events:
+      "onInventoryClose":
+        commands:
+        - "[console]msg <player> Closing the welcome ads!"
+      "onInventoryOpen":
+        commands:
+        - "[console]msg <player> Opening the welcome ads!"
     items:
       '1':
         material: "PLAYER_HEAD"
@@ -151,6 +158,7 @@ inventory:
 * `title`: The title of the inventory window. Can use placeholders.
 * `background`: Overrides the `global-background` for this specific page.
 * `items`: The list of items to display in this GUI.
+* `events`: The command to run on closing/opening event.
 
 #### **Item Settings**
 * `material`: The item's material type.
@@ -171,6 +179,12 @@ commands:
  - "[message]&aHello, <player>!"          # Send a message to the player.
  - "[welcomeads]open welcome-2 <player>"  # Opens another container.
 ```
+
+#### **Events Setting**
+You can use commands from **Item Commands**.
+Available events:
+- "onInventoryClose"
+- "onInventoryOpen"
 
 ### 4. `lang.yml` - Language & Messages
 
