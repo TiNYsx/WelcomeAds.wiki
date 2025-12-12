@@ -173,11 +173,11 @@ inventory:
 #### **Item Commands**
 ```yaml
 commands:
- - "[console]eco give <player> 100"       # Run a command as the server console.
- - "[player]spawn"                        # Make the player run a command.
- - "[close]"                              # Close the inventory.
- - "[message]&aHello, <player>!"          # Send a message to the player.
- - "[welcomeads]open welcome-2 <player>"  # Opens another container.
+ - "[console]eco give <player> 100"         # Run a command as the server console.
+ - "[player]spawn"                          # Make the player run a command.
+ - "[close]"                                # Close the inventory.
+ - "[message]&aHello, <player>!"            # Send a message to the player.
+ - "[sound]minecraft:ui.toast.in <player>"  # Play sound to a the player.
 ```
 
 #### **Events Setting**
